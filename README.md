@@ -70,8 +70,8 @@ Contains the output generated from the experiments, including performance metric
 Example:
 
 ```bash
-python preprocessing/preprocess.py
-python local/train_model.py
+python churn_preprocessing.py
+python churn_ml_local.py
 ```
 
 ### Hadoop Cluster Execution
@@ -101,9 +101,3 @@ This project was developed as an individual coursework submission to demonstrate
 - Machine learning using PySpark MLlib
 - Data preprocessing techniques
 - Performance comparison between local and distributed execution
-
-## Author
-
-**Armand**
-Master of Data Science
-Victoria University of Wellington
