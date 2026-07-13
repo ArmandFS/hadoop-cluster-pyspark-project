@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository contains my individual project for the **Big Data** course. The project demonstrates the use of a **Hadoop cluster** and the **PySpark Machine Learning (MLlib)** library to perform large-scale data processing and machine learning.
+This repository contains my individual project for the Big Data course. The project demonstrates the use of a **Hadoop cluster** and the **PySpark Machine Learning (MLlib)** library to perform large-scale data processing and machine learning.
 
 The repository includes implementations for both a distributed Hadoop cluster environment and a local execution environment, allowing the project to be reproduced regardless of the available infrastructure.
 
